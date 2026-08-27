@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "ci-sonarcloud-challenge",
   "version": "1.0.0",
   "description": "Simple Node.js calculator with CI/CD pipeline using GitHub Actions and SonarCloud",
